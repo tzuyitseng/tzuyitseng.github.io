@@ -73,14 +73,14 @@ a.link-btn, a.link-btn:visited {
 <hr class="gradient-divider" />
 
 <div class="publication-entry">
-  <p><em>preprint</em><br>
+  <p><em>Accepted in principle.</em><br>
   <u>Tseng, T.</u>, Thibault, S., Krzonowski, J., Canault, M., Roy, A. C., Brozzoli, C., & Boulenger, V. <br>
   <b>Decoding phonetic features: Somatotopic and sensorimotor representations in native and non-native consonant perception.</b>
   <em>Under review in iScience (ISCIENCE-D-26-07134R1)</em></p> 
 
 <div class="button-group">
     <a class="link-btn" href="javascript:void(0);" onclick="toggleAbstract(this)">ABS</a>
-    <a class="link-btn" href="https://www.biorxiv.org/content/10.64898/2026.03.06.709780v2.abstract" target="_blank">PDF</a>
+    <a class="link-btn" href="https://www.biorxiv.org/content/10.64898/2026.03.06.709780v3" target="_blank">PDF</a>
   </div>
 
   <div class="abstract-box" style="display:none;">
