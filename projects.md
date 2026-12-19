@@ -97,13 +97,27 @@ Following my doctoral thesis denfense (January 2025), I have been proactively de
 ### Ongoing project & collaborations
 <hr class="gradient-divider" />
 <ul class="custom-bullet-list">
-  <li><B>Speech perception and hearing loss.</B> Preparing postdoctoral fellowship applications for <u>Tzuyi Tseng</u> to investigate how hearing loss influences foreign-accented speech comprehension, in collaboration with <a href="https://uol.de/biologische-psychologie/team/christiane-thiel" style="text-decoration:none;">Christiane Thiel</a> (Universität Oldenburg) and <a href="https://uol.de/en/niederlandistik/mitarbeiter/prof-dr-esther-ruigendijk" style="text-decoration:none;">Esther Ruigendijk</a> (Universität Oldenburg), Oldenburg, Germany.</li>
-  <li><B>Decoding inner speech.</B> Conducting a research project on uncovering the neural dynamics of inner speech from EEG signals, led by <a href="https://lnalborczyk.github.io/" style="text-decoration:none;">Ladislas Nalborczyk</a> (CNRS), Aix-en-Provence, France.</li> 
-  <li><B>Emotion recognition in grammatical gender.</B> Conducting a preliminary investigation of prosodic emotion recognition in gender and non-gendered French, in collaboration with <a href="https://marctang.github.io" style="text-decoration:none;">Marc Allassonnière-Tang</a> (CNRS), Paris, France.</li>
+  <li><B>Speech perception and hearing loss.</B> Preparing postdoctoral fellowship of <u>Tzuyi Tseng</u> to investigate how hearing loss influences foreign-accented speech comprehension, in collaboration with <a href="https://uol.de/biologische-psychologie/team/christiane-thiel" style="text-decoration:none;">Christiane Thiel</a> (Universität Oldenburg) and <a href="https://uol.de/en/niederlandistik/mitarbeiter/prof-dr-esther-ruigendijk" style="text-decoration:none;">Esther Ruigendijk</a> (Universität Oldenburg), Oldenburg, Germany.</li>
+  <li><B>Decoding inner speech.</B>Conducting a research project of <a href="https://lnalborczyk.github.io/" style="text-decoration:none;">Ladislas Nalborczyk</a> (CNRS) & <u>Tzuyi Tseng</u> on uncovering the neural dynamics of lexical tone during inner speech production using open EEG dataset.</li> 
+  <li><B>Emotion recognition in grammatical gender.</B> Conducting a research project of <u>Tzuyi Tseng</u> on prosodic emotion recognition in French grammatical gender, in collaboration with <a href="https://marctang.github.io" style="text-decoration:none;">Marc Allassonnière-Tang</a> (CNRS), Paris, France.</li>
   <li><B>Articulatory imagery in language learning.</B> Developing a new research project co-led by <u>Tzuyi Tseng</u> on articulatory imagery in foreign language learning, in collaboration with <a href="https://lnalborczyk.github.io/" style="text-decoration:none;">Ladislas Nalborczyk</a> (CNRS), Aix-en-Provence, France.</li></ul><br>
 
-### Past participation
+### Project participation
 <hr class="gradient-divider" />
+
+<div class="news-with-pics">
+  <img src="/assets/img/anr-icon.png" alt="ea-icon">
+  <div><b>2026 - <em>present</em>. <b>Principle Investigator</b>. Funded research project by <a href="https://ecoanthropologie.fr/fr" style="text-decoration:none;">Laboratoire Éco-Anthropologie</a> (CNRS-MNHN-UPCité), Paris, France. This project aims to examine the roles of French grammatical gender and emotional prosody across the written and auditory speech modalities. Co-PI with Marc Allassonnière-Tang (CNRS).
+  </div>
+</div>
+<hr style="height:1px;border-width:0;color:gray;background-color:gray">
+
+<div class="news-with-pics">
+  <img src="/assets/img/anr-icon.png" alt="anr-icon">
+  <div><b>2026 - <em>present</em>. Postdoctoral fellow.</b> PI: <a href="http://www.ddl.cnrs.fr/boulenger" style="text-decoration:none;">Olivier Morin</a>. <b>ANR UNPREDICTABLE</b> (<a href="https://anr.fr/Project-ANR-25-CE28-7755" style="text-decoration:none;">ANR-25-CE28-7755</a>) - Uncovering the role of cognition for unpredictable content in the evolution of writing.
+  </div>
+</div>
+<hr style="height:1px;border-width:0;color:gray;background-color:gray">
 
 <div class="news-with-pics">
   <img src="/assets/img/anr-icon.png" alt="anr-icon">
