@@ -107,13 +107,13 @@ Following my doctoral thesis denfense (January 2025), I have been proactively de
 
 <div class="news-with-pics">
   <img src="/assets/img/ea-icon.png" alt="ea-icon">
-  <div><b>2026 - <em>present</em>. <b>Principle Investigator</b>. Funded research project by <a href="https://ecoanthropologie.fr/fr" style="text-decoration:none;">Laboratoire Éco-Anthropologie</a> (CNRS-MNHN-UPCité), Paris, France. This project aims to examine the roles of French grammatical gender and emotional prosody across the written and auditory speech modalities. Co-PI with Marc Allassonnière-Tang (CNRS).
+  <div><b>2026 - <em>present</em>. Principle Investigator</b>. Funded research project by <a href="https://ecoanthropologie.fr/fr" style="text-decoration:none;">Laboratoire Éco-Anthropologie</a> (CNRS-MNHN-UPCité), Paris, France. This project aims to examine the roles of French grammatical gender and emotional prosody across the written and auditory speech modalities. Co-PI with Marc Allassonnière-Tang (CNRS).
   </div>
 </div>
 <hr style="height:1px;border-width:0;color:gray;background-color:gray">
 <div class="news-with-pics">
   <img src="/assets/img/anr-icon.png" alt="anr-icon">
-  <div><b>2026 - <em>present</em>. Postdoctoral fellow.</b> PI: <a href="http://www.ddl.cnrs.fr/boulenger" style="text-decoration:none;">Olivier Morin</a>. <b>ANR UNPREDICTABLE</b> (<a href="https://anr.fr/Project-ANR-25-CE28-7755" style="text-decoration:none;">ANR-25-CE28-7755</a>) - Uncovering the role of cognition for unpredictable content in the evolution of writing.
+  <div><b>2026 - <em>present</em>. Postdoctoral fellow.</b> PI: <a href="https://sites.google.com/site/sitedoliviermorin/?pli=1&authuser=0" style="text-decoration:none;">Olivier Morin</a>. <b>ANR UNPREDICTABLE</b> (<a href="https://anr.fr/Project-ANR-25-CE28-7755" style="text-decoration:none;">ANR-25-CE28-7755</a>) - Uncovering the role of cognition for unpredictable content in the evolution of writing.
   </div>
 </div>
 <hr style="height:1px;border-width:0;color:gray;background-color:gray">
